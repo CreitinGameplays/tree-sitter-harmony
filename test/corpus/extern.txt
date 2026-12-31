@@ -1,0 +1,53 @@
+================================================================================
+extern "C" fn definitions and declarations
+================================================================================
+
+export extern "C" fn kernel_main() -> never {
+    while (true) { }
+}
+
+extern "C" fn serial_putc(c: u8);
+
+---
+
+(source_file
+  (item
+    (exported_item
+      (extern_function_declaration
+        (string_literal
+          (string_content))
+        (identifier)
+        (type
+          (type_path
+            (identifier)))
+        (block
+          (statement
+            (while_statement
+              (expression
+                (range_expression
+                  (logical_or_expression
+                    (logical_and_expression
+                      (comparison_expression
+                        (bitwise_or_expression
+                          (bitwise_xor_expression
+                            (bitwise_and_expression
+                              (shift_expression
+                                (additive_expression
+                                  (multiplicative_expression
+                                    (cast_expression
+                                      (unary_expression
+                                        (postfix_expression
+                                          (primary_expression
+                                            (literal))))))))))))))))
+              (block)))))))
+  (item
+    (extern_function_declaration
+      (string_literal
+        (string_content))
+      (identifier)
+      (parameter_list
+        (parameter
+          (identifier)
+          (type
+            (type_path
+              (identifier))))))))
